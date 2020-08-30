@@ -1,0 +1,8 @@
+# Ubuntu Server 32 bits (mi experiencia)
+
+Notas de mi configuración de ubuntu server 32 bits (de una computadora vieja), mi idea es configurar esta computadora primeramente como servidor web local desde cero, y así adquirir algo de experiencia en estos temas.
+
+1. Instalación del SO linux server de 32bits en la computadora vieja
+2.configurar las interfaces de red.
+3.apache2 para servidor web
+
