@@ -8,7 +8,7 @@ Notas de mi configuración de ubuntu server 32 bits (de una computadora vieja), 
 
 3. [instalar el ssh para acceder al pc remotamente (red local inicialmente)](https://github.com/arbarr/ubuntu-server-32bits/wiki/3.-Instalar-el-ssh-para-acceder-al-pc-remotamente-(red-local-inicialmente)).
 
-     1. 3.1 Para tener en cuenta Usuarios, Grupos y permisos
+4. Tener en cuenta, manejo de Usuarios, Grupos y permisos
 
-4. apache2 para servidor web
+5. apache2 para servidor web
 
