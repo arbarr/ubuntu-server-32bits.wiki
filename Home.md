@@ -6,7 +6,7 @@ Notas de mi configuración de ubuntu server 32 bits (de una computadora vieja), 
 
 2. [configurar las interfaces de red](https://github.com/arbarr/ubuntu-server-32bits/wiki/2.-configurar-las-interfaces-de-red.)
 
-3. instalar el ssh para acceder al pc remotamente (red local inicialmente)
+3. [instalar el ssh para acceder al pc remotamente (red local inicialmente)](https://github.com/arbarr/ubuntu-server-32bits/wiki/3.-Instalar-el-ssh-para-acceder-al-pc-remotamente-(red-local-inicialmente))
 
 4. apache2 para servidor web
 
